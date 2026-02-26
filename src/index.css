@@ -1,6 +1,10 @@
 /* App.module.css veya index.css */
 body {
-  font-family: "Inter", sans-serif; /* Az önce eklediğimiz modern font */
+  font-family: "Poppins", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #f8f9fa;
+  color: #2d3436;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
