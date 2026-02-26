@@ -1,0 +1,38 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.userName {
+  font-weight: 600;
+  color: #2d3436;
+  font-size: 0.95rem;
+}
+
+/* Hoş geldin metnindeki kullanıcı ismini ana rengimizle vurgulayalım */
+.nameSpan {
+  color: #0984e3;
+}
+
+.button {
+  padding: 6px 14px;
+  background-color: transparent;
+  color: #636e72;
+  border: 1px solid #dfe6e9;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  background-color: #ff7675; /* Çıkış butonu için hafif kırmızı uyarı tonu */
+  color: white;
+  border-color: #ff7675;
+}
+
+.button:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,12 @@
+import RegistrationForm from "../RegistrationForm/RegistrationForm";
+import css from "./RegistrationPage.module.css";
+
+const RegistrationPage = () => {
+  return (
+    <div className={css.container}>
+      <h2 className={css.title}>Create Your Account</h2>
+      <RegistrationForm />
+    </div>
+  );
+};
+export default RegistrationPage;

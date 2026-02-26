@@ -1,0 +1,32 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 auto;
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #636e72;
+}
+
+.input {
+  padding: 12px;
+  border: 1px solid #dfe6e9;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s;
+  background-color: #ffffff;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #74b9ff;
+  box-shadow: 0 0 0 3px rgba(116, 185, 255, 0.2);
+}
+
+/* Arama kutusuna özel: placeholder rengini biraz daha açık yapalım */
+.input::placeholder {
+  color: #b2bec3;
+}
