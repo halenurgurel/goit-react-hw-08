@@ -1,12 +1,12 @@
 import { useDispatch, useSelector } from "react-redux";
-import ContactForm from "../ContactForm/ContactForm";
-import SearchBox from "../SearchBox/SearchBox";
-import ContactList from "../ContactList/ContactList";
+import ContactForm from "../../components/ContactForm/ContactForm";
+import SearchBox from "../../components/SearchBox/SearchBox";
+import ContactList from "../../components/ContactList/ContactList";
 import { selectIsLoading, selectError } from "../../redux/contacts/selectors";
 import { useEffect } from "react";
 import { fetchContacts } from "../../redux/contacts/operations";
 import css from "./ContactsPage.module.css";
-import Loader from "../Loader/Loader";
+import Loader from "../../components/Loader/Loader";
 
 const ContactsPage = () => {
   const dispatch = useDispatch();

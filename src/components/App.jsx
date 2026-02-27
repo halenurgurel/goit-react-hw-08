@@ -9,12 +9,12 @@ import RestrictedRoute from "./RestrictedRoute";
 import PrivateRoute from "./PrivateRoute";
 import Loader from "./Loader/Loader";
 
-const HomePage = lazy(() => import("./HomePage/HomePage"));
+const HomePage = lazy(() => import("../pages/HomePage/HomePage"));
 const RegistrationPage = lazy(
-  () => import("./RegistrationPage/RegistrationPage"),
+  () => import("../pages/RegistrationPage/RegistrationPage"),
 );
-const LoginPage = lazy(() => import("./LoginPage/LoginPage"));
-const ContactsPage = lazy(() => import("./ContactsPage/ContactsPage"));
+const LoginPage = lazy(() => import("../pages/LoginPage/LoginPage"));
+const ContactsPage = lazy(() => import("../pages/ContactsPage/ContactsPage"));
 
 const App = () => {
   const dispatch = useDispatch();
